@@ -2,7 +2,7 @@
 <h3 align="center" style='margin-top:0''>Test Automation Engineer at Globant - A passionate front-end developer for hobby</h3>
 
 <div align='center'>
-	<p>🔭 I’m currently working on <b>LATAM Airlines - NDC Product</b> 🔭</p>
+	<p>🔭 I’m currently working on <b>British Airways - Payment Team</b> 🔭</p>
 	<p>👨‍💻 All of my projects are available at <a href='https://www.github.com/erickvicentin'>my Github</a> 👨‍💻</p>
 	<p>💬 Ask me about <b>Testing & Front-End development</b> 💬</p>
 	<p>📫 How to reach me <a href='mailto:erickvicentin14@hotmail.com'>erickvicentin14@hotmail.com</a> 📫</p>
